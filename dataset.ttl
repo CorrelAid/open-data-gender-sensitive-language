@@ -1,18 +1,19 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#dataset> a dcat:Dataset ;
-    dct:creator <http://www.wikidata.org/entity/Q136186131>,
-        <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#all-txt> ;
+    dct:contributor <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#all-txt> ;
+    dct:creator <https://correlaid.org/#organization> ;
     dct:description "Der Datensatz enthält Wörter und Beispielsätze in gendergerechter deutscher Sprache: 2.046 Begriffe (words.csv) und je ein Beispielsatz pro Begriff (sentences.csv), jeweils in neutraler, maskuliner, femininer und inklusiver Form (mit Doppelpunkt, Unterstrich, Sternchen, Schrägstrich und Großbuchstaben)."@de,
         "Words and example sentences in gender-sensitive German: 2,046 terms (words.csv) and one example sentence per term (sentences.csv), each in neutral, masculine, feminine and inclusive form (with colon, underscore, asterisk, slash and capital letters)."@en ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
-    dct:publisher <http://www.wikidata.org/entity/Q136186131> ;
+    dct:publisher <https://civic-data.de/#organization> ;
     dct:title "Open Data für gendergerechte Sprache"@de,
         "Open data for gender-sensitive language"@en ;
     dcat:contactPoint <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#contact> ;
@@ -28,14 +29,22 @@
 
 <http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
 
+<https://civic-data.de/#organization> a foaf:Agent ;
+    owl:sameAs <http://www.wikidata.org/entity/Q136186131> ;
+    foaf:name "Civic Data Lab"@de .
+
+<https://correlaid.org/#organization> a foaf:Agent ;
+    owl:sameAs <http://www.wikidata.org/entity/Q131764066> ;
+    foaf:name "CorrelAid e.V."@de .
+
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#all-txt> a foaf:Agent ;
     foaf:homepage <https://www.all-txt.de> ;
     foaf:name "all.txt" .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#contact> a vcard:Organization ;
-    vcard:fn "all.txt / Civic Data Lab" ;
-    vcard:hasEmail <mailto:info@all-txt.de>,
-        <mailto:mail@civic-data.de> .
+    vcard:fn "Civic Data Lab"@de ;
+    vcard:hasEmail <mailto:mail@civic-data.de> ;
+    vcard:hasURL <https://civic-data.de/> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences> a dcat:Distribution ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
@@ -56,9 +65,6 @@
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
 
 <http://www.iana.org/assignments/media-types/text/csv> a dct:MediaType .
-
-<http://www.wikidata.org/entity/Q136186131> a foaf:Agent ;
-    foaf:name "Civic Data Lab"@de .
 
 <https://creativecommons.org/licenses/by-nc-sa/4.0/> a dct:LicenseDocument ;
     dct:title "CC BY-NC-SA 4.0" .
