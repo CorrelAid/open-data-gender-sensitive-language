@@ -1,4 +1,6 @@
+@prefix adms: <http://www.w3.org/ns/adms#> .
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dcatap: <http://data.europa.eu/r5r/> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
@@ -7,6 +9,7 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#dataset> a dcat:Dataset ;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/STABLE> ;
     dct:creator <https://correlaid.org/#organization> ;
     dct:description "Der Datensatz enthält Wörter und Beispielsätze in gendergerechter deutscher Sprache: 2.046 Begriffe (words.csv) und 2.007 Beispielsätze (sentences.csv), jeweils in neutraler, maskuliner, femininer und inklusiver Form (mit Doppelpunkt, Unterstrich, Sternchen, Schrägstrich und Großbuchstaben)."@de,
         "Words and example sentences in gender-sensitive German: 2,046 terms (words.csv) and 2,007 example sentences (sentences.csv), each in neutral, masculine, feminine and inclusive form (with colon, underscore, asterisk, slash and capital letters)."@en ;
@@ -52,21 +55,25 @@
     vcard:hasURL <https://civic-data.de/> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences> a dcat:Distribution ;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/STABLE> ;
     dct:conformsTo <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
     dct:title "Beispielsätze (sentences.csv)"@de,
         "Example sentences (sentences.csv)"@en ;
+    adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
     dcat:accessURL <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/d7a20aea604a4b6db7f32f3790a79a09053ebaaa/data/sentences.csv> ;
     dcat:downloadURL <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/d7a20aea604a4b6db7f32f3790a79a09053ebaaa/data/sentences.csv> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-words> a dcat:Distribution ;
+    dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/STABLE> ;
     dct:conformsTo <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
     dct:title "Begriffe (words.csv)"@de,
         "Terms (words.csv)"@en ;
+    adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
     dcat:accessURL <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/d7a20aea604a4b6db7f32f3790a79a09053ebaaa/data/words.csv> ;
     dcat:downloadURL <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/d7a20aea604a4b6db7f32f3790a79a09053ebaaa/data/words.csv> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .

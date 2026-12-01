@@ -15,7 +15,10 @@ RAW = "https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-la
 DOC = f"{RAW}/main/dataset.ttl"
 VCARD = Namespace("http://www.w3.org/2006/vcard/ns#")
 LANG = Namespace("http://publications.europa.eu/resource/authority/language/")
-g = Graph(); g.bind("dcat", DCAT); g.bind("dct", DCTERMS); g.bind("foaf", FOAF); g.bind("vcard", VCARD)
+DCATAP = Namespace("http://data.europa.eu/r5r/"); ADMS = Namespace("http://www.w3.org/ns/adms#")
+STABLE = URIRef("http://publications.europa.eu/resource/authority/planned-availability/STABLE")
+COMPLETED = URIRef("http://publications.europa.eu/resource/authority/distribution-status/COMPLETED")
+g = Graph(); g.bind("dcat", DCAT); g.bind("dct", DCTERMS); g.bind("foaf", FOAF); g.bind("vcard", VCARD); g.bind("dcatap", DCATAP); g.bind("adms", ADMS)
 ds = URIRef(f"{DOC}#dataset")
 cdl = URIRef("https://civic-data.de/#organization")
 correlaid = URIRef("https://correlaid.org/#organization")
@@ -39,6 +42,7 @@ for k in ["Open Data", "gendergerechte Sprache", "genderinklusive Sprache", "gen
     g.add((ds, DCAT.keyword, L(k, "de")))
 g.add((ds, DCAT.landingPage, URIRef("https://github.com/CorrelAid/open-data-gender-sensitive-language")))
 g.add((ds, DCAT.contactPoint, contact))
+g.add((ds, DCATAP.availability, STABLE))
 THEME = "http://publications.europa.eu/resource/authority/data-theme/"
 for code, de, en in [("SOCI", "Bevölkerung und Gesellschaft", "Population and society"),
                      ("EDUC", "Bildung, Kultur und Sport", "Education, culture and sport")]:
@@ -56,6 +60,7 @@ for name, title_de, title_en in [("words", "Begriffe", "Terms"), ("sentences", "
     g.add((d, DCTERMS.title, L(f"{title_de} ({name}.csv)", "de"))); g.add((d, DCTERMS.title, L(f"{title_en} ({name}.csv)", "en")))
     g.add((d, DCAT.accessURL, url)); g.add((d, DCAT.downloadURL, url))
     g.add((d, DCAT.mediaType, csv)); g.add((d, DCTERMS.conformsTo, schema)); g.add((d, DCTERMS.license, lic)); g.add((d, DCTERMS.modified, modified))
+    g.add((d, DCATAP.availability, STABLE)); g.add((d, ADMS.status, COMPLETED))
 
 g.add((cdl, RDF.type, FOAF.Agent)); g.add((cdl, FOAF.name, L("Civic Data Lab", "de"))); g.add((cdl, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q136186131")))
 g.add((correlaid, RDF.type, FOAF.Agent)); g.add((correlaid, FOAF.name, L("CorrelAid e.V.", "de"))); g.add((correlaid, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q131764066")))
