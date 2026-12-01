@@ -15,6 +15,7 @@ Open Data for gender-sensitive and gender-inclusive language in German.
 **Herausgebende Organisationen:** [all.txt](https://www.all-txt.de) in Kooperation mit dem [Civic Data Lab](https://civic-data.de)  
 **Kontakt:** [info@all-txt.de](info@all-txt.de) // [mail@civic-data.de](mail@civic-data.de)  
 **Maschinenlesbare Metadaten (DCAT-AP):** [dataset.ttl](dataset.ttl)  
+**Spaltenbeschreibung (CSVW):** [table-schema.json](table-schema.json)  
 
 ## Datensatz
 Der Datensatz besteht aus zwei Teilen.  

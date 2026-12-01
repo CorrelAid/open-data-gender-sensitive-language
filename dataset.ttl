@@ -2,13 +2,14 @@
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#dataset> a dcat:Dataset ;
     dct:creator <https://correlaid.org/#organization> ;
-    dct:description "Der Datensatz enthält Wörter und Beispielsätze in gendergerechter deutscher Sprache: 2.046 Begriffe (words.csv) und je ein Beispielsatz pro Begriff (sentences.csv), jeweils in neutraler, maskuliner, femininer und inklusiver Form (mit Doppelpunkt, Unterstrich, Sternchen, Schrägstrich und Großbuchstaben)."@de,
-        "Words and example sentences in gender-sensitive German: 2,046 terms (words.csv) and one example sentence per term (sentences.csv), each in neutral, masculine, feminine and inclusive form (with colon, underscore, asterisk, slash and capital letters)."@en ;
+    dct:description "Der Datensatz enthält Wörter und Beispielsätze in gendergerechter deutscher Sprache: 2.046 Begriffe (words.csv) und 2.007 Beispielsätze (sentences.csv), jeweils in neutraler, maskuliner, femininer und inklusiver Form (mit Doppelpunkt, Unterstrich, Sternchen, Schrägstrich und Großbuchstaben)."@de,
+        "Words and example sentences in gender-sensitive German: 2,046 terms (words.csv) and 2,007 example sentences (sentences.csv), each in neutral, masculine, feminine and inclusive form (with colon, underscore, asterisk, slash and capital letters)."@en ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
@@ -24,7 +25,17 @@
         "genderinklusive Sprache"@de,
         "genderneutrale Sprache"@de ;
     dcat:landingPage <https://github.com/CorrelAid/open-data-gender-sensitive-language> ;
+    dcat:theme <http://publications.europa.eu/resource/authority/data-theme/EDUC>,
+        <http://publications.europa.eu/resource/authority/data-theme/SOCI> ;
     foaf:page <https://civic-data.de/all-txt/> .
+
+<http://publications.europa.eu/resource/authority/data-theme/EDUC> a skos:Concept ;
+    skos:prefLabel "Bildung, Kultur und Sport"@de,
+        "Education, culture and sport"@en .
+
+<http://publications.europa.eu/resource/authority/data-theme/SOCI> a skos:Concept ;
+    skos:prefLabel "Bevölkerung und Gesellschaft"@de,
+        "Population and society"@en .
 
 <http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
 
@@ -42,6 +53,7 @@
     vcard:hasURL <https://civic-data.de/> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences> a dcat:Distribution ;
+    dct:conformsTo <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
     dct:title "Beispielsätze (sentences.csv)"@de,
@@ -51,6 +63,7 @@
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-words> a dcat:Distribution ;
+    dct:conformsTo <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
     dct:title "Begriffe (words.csv)"@de,
@@ -60,6 +73,9 @@
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
 
 <http://www.iana.org/assignments/media-types/text/csv> a dct:MediaType .
+
+<https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> a dct:Standard ;
+    dct:title "Spaltenvertrag (CSVW) für words.csv und sentences.csv"@de .
 
 <https://creativecommons.org/licenses/by-nc-sa/4.0/> a dct:LicenseDocument ;
     dct:title "CC BY-NC-SA 4.0" .

@@ -1,0 +1,151 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "@language": "de"
+    }
+  ],
+  "dc:title": "Open Data für gendergerechte Sprache",
+  "dc:description": "Spaltenvertrag der beiden CSV-Distributionen. Beide Tabellen haben dieselben acht Spalten, eine pro Form. Werte können ein führendes Leerzeichen haben (skipInitialSpace).",
+  "dc:license": {
+    "@id": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "dialect": {
+    "header": true,
+    "delimiter": ",",
+    "encoding": "utf-8",
+    "skipInitialSpace": true
+  },
+  "tables": [
+    {
+      "url": "data/words.csv",
+      "dc:description": "Begriffe: ein Begriff pro Zeile, jede Spalte enthält ihn in einer Form.",
+      "tableSchema": {
+        "null": "",
+        "columns": [
+          {
+            "name": "neutral",
+            "titles": "neutral",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "geschlechtsneutrale Form, z. B. „Studierende“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          },
+          {
+            "name": "maskulinum",
+            "titles": "maskulinum",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "maskuline Form, z. B. „Studenten“"
+          },
+          {
+            "name": "femininum",
+            "titles": "femininum",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "feminine Form, z. B. „Studentinnen“"
+          },
+          {
+            "name": "inkl_Doppelpunkt",
+            "titles": "inkl_Doppelpunkt ",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "inklusive Form mit Doppelpunkt, z. B. „Student:innen“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          },
+          {
+            "name": "inkl_Unterstrich",
+            "titles": "inkl_Unterstrich",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "inklusive Form mit Unterstrich, z. B. „Student_innen“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          },
+          {
+            "name": "inkl_Sternchen",
+            "titles": "inkl_Sternchen",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "inklusive Form mit Sternchen, z. B. „Student*innen“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          },
+          {
+            "name": "inkl_Schrägstrich",
+            "titles": "inkl_Schrägstrich",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "inklusive Form mit Schrägstrich, z. B. „Student/innen“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          },
+          {
+            "name": "inkl_Grossbuchstaben",
+            "titles": "inkl_Grossbuchstaben",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "inklusive Form mit Großbuchstaben (Binnen-I), z. B. „StudentInnen“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          }
+        ]
+      }
+    },
+    {
+      "url": "data/sentences.csv",
+      "dc:description": "Beispielsätze: ein Satz pro Zeile, in jeder Spalte konsistent in einer Form formuliert. Die Zeilen sind nicht mit words.csv verknüpft.",
+      "tableSchema": {
+        "null": "",
+        "columns": [
+          {
+            "name": "neutral",
+            "titles": "neutral",
+            "datatype": "string",
+            "required": false,
+            "dc:description": "geschlechtsneutrale Form, z. B. „Die Workshopleitung erklärte den Teilnehmenden die Ziele und den Ablauf des Seminars.“; leer, wenn für den Eintrag keine solche Form angegeben ist"
+          },
+          {
+            "name": "maskulinum",
+            "titles": "maskulinum",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "maskuline Form, z. B. „Der Workshopleiter erklärte den Teilnehmern die Ziele und den Ablauf des Seminars.“"
+          },
+          {
+            "name": "femininum",
+            "titles": "femininum",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "feminine Form, z. B. „Die Workshopleiterin erklärte den Teilnehmerinnen die Ziele und den Ablauf des Seminars.“"
+          },
+          {
+            "name": "inkl_Doppelpunkt",
+            "titles": "inkl_Doppelpunkt",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "inklusive Form mit Doppelpunkt, z. B. „Dier Workshopleiter:in erklärte den Teilnehmer:innen die Ziele und den Ablauf des Seminars.“"
+          },
+          {
+            "name": "inkl_Unterstrich",
+            "titles": "inkl_Unterstrich",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "inklusive Form mit Unterstrich, z. B. „Dier Workshopleiter_in erklärte den Teilnehmer_innen die Ziele und den Ablauf des Seminars.“"
+          },
+          {
+            "name": "inkl_Sternchen",
+            "titles": "inkl_Sternchen",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "inklusive Form mit Sternchen, z. B. „Dier Workshopleiter*in erklärte den Teilnehmer*innen die Ziele und den Ablauf des Seminars.“"
+          },
+          {
+            "name": "inkl_Schrägstrich",
+            "titles": "inkl_Schrägstrich",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "inklusive Form mit Schrägstrich, z. B. „Dier Workshopleiter/in erklärte den Teilnehmer/innen die Ziele und den Ablauf des Seminars.“"
+          },
+          {
+            "name": "inkl_Grossbuchstaben",
+            "titles": "inkl_Grossbuchstaben",
+            "datatype": "string",
+            "required": true,
+            "dc:description": "inklusive Form mit Großbuchstaben (Binnen-I), z. B. „Dier WorkshopleiterIn erklärte den TeilnehmerInnen die Ziele und den Ablauf des Seminars.“"
+          }
+        ]
+      }
+    }
+  ]
+}
