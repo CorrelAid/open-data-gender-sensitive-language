@@ -19,7 +19,7 @@
     dct:publisher <https://civic-data.de/#organization> ;
     dct:title "Datensatz für gendergerechte Sprache"@de,
         "Dataset for gender-sensitive language"@en ;
-    dcat:contactPoint <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#contact> ;
+    dcat:contactPoint <https://civic-data.de/id/contact> ;
     dcat:distribution <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences>,
         <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-words> ;
     dcat:keyword "NLP"@de,
@@ -45,14 +45,15 @@
     owl:sameAs <http://www.wikidata.org/entity/Q136186131> ;
     foaf:name "Civic Data Lab"@de .
 
+<https://civic-data.de/id/contact> a vcard:Kind,
+        vcard:Organization ;
+    vcard:fn "Civic Data Lab"@de ;
+    vcard:hasEmail <mailto:mail@civic-data.de> ;
+    vcard:hasURL <https://civic-data.de/kontakt/> .
+
 <https://correlaid.org/#organization> a foaf:Agent ;
     owl:sameAs <http://www.wikidata.org/entity/Q131764066> ;
     foaf:name "CorrelAid e.V."@de .
-
-<https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#contact> a vcard:Organization ;
-    vcard:fn "Civic Data Lab"@de ;
-    vcard:hasEmail <mailto:mail@civic-data.de> ;
-    vcard:hasURL <https://civic-data.de/> .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences> a dcat:Distribution ;
     dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/STABLE> ;
