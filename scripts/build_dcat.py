@@ -22,7 +22,7 @@ g = Graph(); g.bind("dcat", DCAT); g.bind("dct", DCTERMS); g.bind("foaf", FOAF);
 ds = URIRef(f"{DOC}#dataset")
 cdl = URIRef("https://civic-data.de/#organization")
 correlaid = URIRef("https://correlaid.org/#organization")
-contact = URIRef(f"{DOC}#contact")
+contact = URIRef("https://civic-data.de/id/contact")  # the CDL's shared contact point
 lic = URIRef("https://creativecommons.org/licenses/by-nc-sa/4.0/")
 csv = URIRef("http://www.iana.org/assignments/media-types/text/csv")
 modified = Literal("2024-08-15", datatype=XSD.date)
@@ -64,8 +64,8 @@ for name, title_de, title_en in [("words", "Begriffe", "Terms"), ("sentences", "
 
 g.add((cdl, RDF.type, FOAF.Agent)); g.add((cdl, FOAF.name, L("Civic Data Lab", "de"))); g.add((cdl, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q136186131")))
 g.add((correlaid, RDF.type, FOAF.Agent)); g.add((correlaid, FOAF.name, L("CorrelAid e.V.", "de"))); g.add((correlaid, OWL.sameAs, URIRef("http://www.wikidata.org/entity/Q131764066")))
-g.add((contact, RDF.type, VCARD.Organization)); g.add((contact, VCARD.fn, L("Civic Data Lab", "de")))
-g.add((contact, VCARD.hasEmail, URIRef("mailto:mail@civic-data.de"))); g.add((contact, VCARD.hasURL, URIRef("https://civic-data.de/")))
+g.add((contact, RDF.type, VCARD.Kind)); g.add((contact, RDF.type, VCARD.Organization)); g.add((contact, VCARD.fn, L("Civic Data Lab", "de")))
+g.add((contact, VCARD.hasEmail, URIRef("mailto:mail@civic-data.de"))); g.add((contact, VCARD.hasURL, URIRef("https://civic-data.de/kontakt/")))
 g.add((lic, RDF.type, DCTERMS.LicenseDocument)); g.add((lic, DCTERMS.title, Literal("CC BY-NC-SA 4.0")))
 g.add((csv, RDF.type, DCTERMS.MediaType)); g.add((LANG.DEU, RDF.type, DCTERMS.LinguisticSystem))
 g.serialize(out, format="turtle")
