@@ -23,7 +23,6 @@
     dcat:distribution <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences>,
         <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-words> ;
     dcat:keyword "NLP"@de,
-        "Open Data"@de,
         "gendergerechte Sprache"@de,
         "genderinklusive Sprache"@de,
         "genderneutrale Sprache"@de ;
