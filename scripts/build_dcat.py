@@ -40,6 +40,8 @@ g.add((ds, DCTERMS.modified, modified))
 g.add((ds, DCTERMS.language, LANG.DEU))
 for k in ["gendergerechte Sprache", "genderinklusive Sprache", "genderneutrale Sprache", "NLP"]:
     g.add((ds, DCAT.keyword, L(k, "de")))
+for k in ["gender-sensitive language", "gender-inclusive language", "gender-neutral language", "NLP"]:
+    g.add((ds, DCAT.keyword, L(k, "en")))
 g.add((ds, DCAT.landingPage, URIRef("https://github.com/CorrelAid/open-data-gender-sensitive-language")))
 g.add((ds, DCAT.contactPoint, contact))
 g.add((ds, DCATAP.availability, STABLE))
