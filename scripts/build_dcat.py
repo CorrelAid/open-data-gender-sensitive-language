@@ -40,7 +40,8 @@ correlaid = URIRef("https://correlaid.org/#organization")
 contact = URIRef("https://civic-data.de/id/contact")  # the CDL's shared contact point
 lic = URIRef("https://creativecommons.org/licenses/by-nc-sa/4.0/")
 csv = URIRef("http://www.iana.org/assignments/media-types/text/csv")
-modified = Literal("2024-08-15", datatype=XSD.date)
+# Last change to the data, from the same git dates as the temporal coverage.
+modified = Literal(compiled_to, datatype=XSD.date)
 L = lambda t, l: Literal(t, lang=l)
 
 g.add((ds, RDF.type, DCAT.Dataset))
