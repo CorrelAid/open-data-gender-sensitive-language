@@ -17,7 +17,7 @@
         "Words and example sentences in gender-sensitive German: 2,046 terms (words.csv) and 2,007 example sentences (sentences.csv), each in neutral, masculine, feminine and inclusive form (with colon, underscore, asterisk, slash and capital letters)."@en ;
     dct:language <http://publications.europa.eu/resource/authority/language/DEU> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
-    dct:modified "2024-08-15"^^xsd:date ;
+    dct:modified "2024-08-20"^^xsd:date ;
     dct:publisher <https://civic-data.de/#organization> ;
     dct:spatial <http://publications.europa.eu/resource/authority/country/DEU> ;
     dct:temporal <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#temporal> ;
@@ -83,7 +83,7 @@
         "CSV file with one row per example sentence in neutral, masculine, feminine and five inclusive forms."@en ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
-    dct:modified "2024-08-15"^^xsd:date ;
+    dct:modified "2024-08-20"^^xsd:date ;
     dct:title "Beispielsätze (sentences.csv)"@de,
         "Example sentences (sentences.csv)"@en ;
     adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
@@ -98,7 +98,7 @@
         "CSV file with one row per term in neutral, masculine, feminine and five inclusive forms."@en ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
-    dct:modified "2024-08-15"^^xsd:date ;
+    dct:modified "2024-08-20"^^xsd:date ;
     dct:title "Begriffe (words.csv)"@de,
         "Terms (words.csv)"@en ;
     adms:status <http://publications.europa.eu/resource/authority/distribution-status/COMPLETED> ;
