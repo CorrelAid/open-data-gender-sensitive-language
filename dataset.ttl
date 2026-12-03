@@ -40,8 +40,6 @@
 
 <http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dct:RightsStatement .
 
-<http://publications.europa.eu/resource/authority/country/DEU> a dct:Location .
-
 <http://publications.europa.eu/resource/authority/data-theme/EDUC> a skos:Concept ;
     skos:prefLabel "Bildung, Kultur und Sport"@de,
         "Education, culture and sport"@en .
@@ -53,12 +51,6 @@
 <http://publications.europa.eu/resource/authority/frequency/IRREG> a dct:Frequency .
 
 <http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
-
-<http://purl.org/adms/licencetype/Attribution> a skos:Concept .
-
-<http://purl.org/adms/licencetype/NonCommercialUseOnly> a skos:Concept .
-
-<http://purl.org/adms/licencetype/ShareAlike> a skos:Concept .
 
 <https://civic-data.de/#organization> a foaf:Agent ;
     dct:type <http://purl.org/adms/publishertype/NonProfitOrganisation> ;
@@ -111,8 +103,6 @@
     dcat:startDate "2024-08-20"^^xsd:date .
 
 <http://publications.europa.eu/resource/authority/file-type/CSV> a dct:MediaTypeOrExtent .
-
-<http://purl.org/adms/publishertype/NonProfitOrganisation> a skos:Concept .
 
 <http://www.iana.org/assignments/media-types/text/csv> a dct:MediaType .
 
