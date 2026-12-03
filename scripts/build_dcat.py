@@ -62,7 +62,7 @@ g.add((ds, DCAT.landingPage, URIRef("https://github.com/CorrelAid/open-data-gend
 g.add((ds, DCAT.contactPoint, contact))
 g.add((ds, DCATAP.availability, STABLE))
 g.add((ds, DCTERMS.accrualPeriodicity, IRREG)); g.add((ds, DCTERMS.accessRights, PUBLIC))
-g.add((ds, DCTERMS.spatial, GERMANY)); g.add((GERMANY, RDF.type, DCTERMS.Location))
+g.add((ds, DCTERMS.spatial, GERMANY))
 temporal = URIRef(f"{DOC}#temporal")
 g.add((ds, DCTERMS.temporal, temporal)); g.add((temporal, RDF.type, DCTERMS.PeriodOfTime))
 g.add((temporal, DCAT.startDate, Literal(compiled_from, datatype=XSD.date)))
@@ -100,10 +100,9 @@ g.add((contact, RDF.type, VCARD.Kind)); g.add((contact, RDF.type, VCARD.Organiza
 g.add((contact, VCARD.hasEmail, URIRef("mailto:mail@civic-data.de"))); g.add((contact, VCARD.hasURL, URIRef("https://civic-data.de/kontakt/")))
 for agent in (cdl, correlaid):
     g.add((agent, DCTERMS.type, NON_PROFIT))
-g.add((NON_PROFIT, RDF.type, SKOS.Concept))
 g.add((lic, RDF.type, DCTERMS.LicenseDocument)); g.add((lic, DCTERMS.title, Literal("CC BY-NC-SA 4.0")))
 for lt in ("Attribution", "NonCommercialUseOnly", "ShareAlike"):
-    g.add((lic, DCTERMS.type, LICENCE_TYPE[lt])); g.add((LICENCE_TYPE[lt], RDF.type, SKOS.Concept))
+    g.add((lic, DCTERMS.type, LICENCE_TYPE[lt]))
 g.add((csv, RDF.type, DCTERMS.MediaType)); g.add((CSV_FORMAT, RDF.type, DCTERMS.MediaTypeOrExtent))
 g.add((IRREG, RDF.type, DCTERMS.Frequency)); g.add((PUBLIC, RDF.type, DCTERMS.RightsStatement)); g.add((LANG.DEU, RDF.type, DCTERMS.LinguisticSystem))
 g.serialize(out, format="turtle")
