@@ -19,6 +19,8 @@
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
     dct:publisher <https://civic-data.de/#organization> ;
+    dct:spatial <http://publications.europa.eu/resource/authority/country/DEU> ;
+    dct:temporal <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#temporal> ;
     dct:title "Datensatz für gendergerechte Sprache"@de,
         "Dataset for gender-sensitive language"@en ;
     dcat:contactPoint <https://civic-data.de/id/contact> ;
@@ -38,6 +40,8 @@
 
 <http://publications.europa.eu/resource/authority/access-right/PUBLIC> a dct:RightsStatement .
 
+<http://publications.europa.eu/resource/authority/country/DEU> a dct:Location .
+
 <http://publications.europa.eu/resource/authority/data-theme/EDUC> a skos:Concept ;
     skos:prefLabel "Bildung, Kultur und Sport"@de,
         "Education, culture and sport"@en .
@@ -50,7 +54,14 @@
 
 <http://publications.europa.eu/resource/authority/language/DEU> a dct:LinguisticSystem .
 
+<http://purl.org/adms/licencetype/Attribution> a skos:Concept .
+
+<http://purl.org/adms/licencetype/NonCommercialUseOnly> a skos:Concept .
+
+<http://purl.org/adms/licencetype/ShareAlike> a skos:Concept .
+
 <https://civic-data.de/#organization> a foaf:Agent ;
+    dct:type <http://purl.org/adms/publishertype/NonProfitOrganisation> ;
     owl:sameAs <http://www.wikidata.org/entity/Q136186131> ;
     foaf:name "Civic Data Lab" .
 
@@ -61,12 +72,15 @@
     vcard:hasURL <https://civic-data.de/kontakt/> .
 
 <https://correlaid.org/#organization> a foaf:Agent ;
+    dct:type <http://purl.org/adms/publishertype/NonProfitOrganisation> ;
     owl:sameAs <http://www.wikidata.org/entity/Q131764066> ;
     foaf:name "CorrelAid e.V." .
 
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-sentences> a dcat:Distribution ;
     dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/STABLE> ;
     dct:conformsTo <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> ;
+    dct:description "CSV-Datei mit einer Zeile pro Beispielsatz in neutraler, maskuliner, femininer und fünf inklusiven Formen."@de,
+        "CSV file with one row per example sentence in neutral, masculine, feminine and five inclusive forms."@en ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
@@ -80,6 +94,8 @@
 <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#distribution-words> a dcat:Distribution ;
     dcatap:availability <http://publications.europa.eu/resource/authority/planned-availability/STABLE> ;
     dct:conformsTo <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/table-schema.json> ;
+    dct:description "CSV-Datei mit einer Zeile pro Begriff in neutraler, maskuliner, femininer und fünf inklusiven Formen."@de,
+        "CSV file with one row per term in neutral, masculine, feminine and five inclusive forms."@en ;
     dct:format <http://publications.europa.eu/resource/authority/file-type/CSV> ;
     dct:license <https://creativecommons.org/licenses/by-nc-sa/4.0/> ;
     dct:modified "2024-08-15"^^xsd:date ;
@@ -90,7 +106,13 @@
     dcat:downloadURL <https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/d7a20aea604a4b6db7f32f3790a79a09053ebaaa/data/words.csv> ;
     dcat:mediaType <http://www.iana.org/assignments/media-types/text/csv> .
 
+<https://raw.githubusercontent.com/CorrelAid/open-data-gender-sensitive-language/main/dataset.ttl#temporal> a dct:PeriodOfTime ;
+    dcat:endDate "2024-08-20"^^xsd:date ;
+    dcat:startDate "2024-08-20"^^xsd:date .
+
 <http://publications.europa.eu/resource/authority/file-type/CSV> a dct:MediaTypeOrExtent .
+
+<http://purl.org/adms/publishertype/NonProfitOrganisation> a skos:Concept .
 
 <http://www.iana.org/assignments/media-types/text/csv> a dct:MediaType .
 
@@ -98,5 +120,8 @@
     dct:title "Spaltenvertrag (CSVW) für words.csv und sentences.csv"@de .
 
 <https://creativecommons.org/licenses/by-nc-sa/4.0/> a dct:LicenseDocument ;
-    dct:title "CC BY-NC-SA 4.0" .
+    dct:title "CC BY-NC-SA 4.0" ;
+    dct:type <http://purl.org/adms/licencetype/Attribution>,
+        <http://purl.org/adms/licencetype/NonCommercialUseOnly>,
+        <http://purl.org/adms/licencetype/ShareAlike> .
 
